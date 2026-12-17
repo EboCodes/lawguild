@@ -146,11 +146,12 @@ h1, h2, h3 { font-weight: 400; }
 .status { font-weight: 500; }
 .fine { color: var(--ink-soft); font-size: 15px; }
 
-/* Footer */
-.end { padding: clamp(64px, 8vw, 120px) var(--gutter) 40px; }
-.end-mark { font: 400 clamp(72px, 17vw, 300px)/0.85 var(--display); letter-spacing: -0.03em; margin-bottom: 40px; }
+/* Footer: quiet columns and the professional notice */
+.end { padding: clamp(56px, 7vw, 96px) var(--gutter) 40px; max-width: 1500px; margin: 0 auto; }
 .end-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gutter); color: var(--ink-soft); }
-.end-cols a { color: var(--ink); text-underline-offset: 4px; display: inline-flex; min-height: 32px; align-items: center; }
+.end-name { font: 400 26px/1.1 var(--display); color: var(--ink); margin-bottom: 6px; }
+.end-cols a { color: var(--ink); text-underline-offset: 4px; display: inline-flex; min-height: 36px; align-items: center; }
+.end-notice { margin-top: 48px; padding-top: 20px; box-shadow: inset 0 1px 0 #d9d8d0; color: var(--ink-soft); font-size: 14px; max-width: 90ch; }
 
 /* Entrance */
 .js .rise { opacity: 0; transform: translateY(18px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
