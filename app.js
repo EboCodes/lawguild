@@ -83,14 +83,15 @@
   const subject = document.getElementById('f-subject');
   out.cta.addEventListener('click', () => { subject.value = out.cta.dataset.subject; });
 
-  // ── Entrance: added by script so nothing is hidden if it fails ──
-  const parts = [...document.querySelectorAll('.matters h2, .register, .statement, .chambers-text p, .counsel h2, .people li, .approach h2, .principles > div, .consult-intro, .form')];
-  parts.forEach((el, i) => { el.classList.add('rise'); el.style.transitionDelay = `${(i % 3) * 80}ms`; });
-  let ticking = false;
-  const sweep = () => { ticking = false; parts.forEach((el) => { if (el.getBoundingClientRect().top < innerHeight * 0.92) el.classList.add('in'); }); };
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(sweep); } }, { passive: true });
-  addEventListener('hashchange', sweep);
-  requestAnimationFrame(sweep);
+  // In-page links scroll by script, so they also work inside embedded previews
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').length < 2) return;
+    const t = document.getElementById(a.getAttribute('href').slice(1));
+    if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+  });
 
   // ── Consultation form: same Google Apps Script endpoint and fields as before ──
   const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyxamV4HD-KyDbnG4EpczT4AVYAjTCUrh14Fn3cP9hbanCoQCkf0AyizUiA0k1uHvPD/exec';

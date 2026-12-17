@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -30,26 +30,34 @@
 <main id="top">
 
   <section class="hero">
-    <h1>Clear counsel. Decisive action.</h1>
-    <div class="hero-foot">
-      <p>LawGuild advises individuals and businesses across Nigeria on corporate, property, family, criminal and civil matters: preventing disputes where we can, and resolving them firmly where we must.</p>
+    <div class="hero-text">
+      <h1>Clear counsel. Decisive action.</h1>
+      <p class="hero-sub">LawGuild advises individuals and businesses across Nigeria on corporate, property, family, criminal and civil matters: preventing disputes where we can, and resolving them firmly where we must.</p>
       <div class="hero-act">
         <a href="#consult" class="button">Request a consultation</a>
         <p class="note">Confidential. We respond within one working day.</p>
       </div>
+      <dl class="hero-facts">
+        <div><dt>Chambers</dt><dd>Lagos</dd></div>
+        <div><dt>Practice areas</dt><dd>Six</dd></div>
+        <div><dt>First reply</dt><dd>One working day</dd></div>
+      </dl>
     </div>
+    <figure class="hero-photo">
+      <img src="img/counsel-window.webp" width="1200" height="1800" fetchpriority="high" alt="A lawyer in a dark suit fastening his cuff by a window, in black and white">
+    </figure>
   </section>
 
   <section id="matters" class="matters" aria-labelledby="matters-title">
     <h2 id="matters-title">What is your matter?</h2>
     <div class="register">
       <div class="register-list" role="tablist" aria-label="Practice areas" aria-orientation="vertical">
-        <button role="tab" id="t-corporate" aria-controls="p-matter" aria-selected="true" data-key="corporate">Corporate and commercial</button>
-        <button role="tab" id="t-property" aria-controls="p-matter" aria-selected="false" data-key="property">Property and real estate</button>
-        <button role="tab" id="t-family" aria-controls="p-matter" aria-selected="false" data-key="family">Family</button>
-        <button role="tab" id="t-criminal" aria-controls="p-matter" aria-selected="false" data-key="criminal">Criminal defence</button>
-        <button role="tab" id="t-civil" aria-controls="p-matter" aria-selected="false" data-key="civil">Civil litigation</button>
-        <button role="tab" id="t-advisory" aria-controls="p-matter" aria-selected="false" data-key="advisory">Compliance and advisory</button>
+        <button role="tab" id="t-corporate" aria-controls="p-matter" aria-selected="true" data-key="corporate"><span class="num" aria-hidden="true">I</span>Corporate and commercial</button>
+        <button role="tab" id="t-property" aria-controls="p-matter" aria-selected="false" data-key="property"><span class="num" aria-hidden="true">II</span>Property and real estate</button>
+        <button role="tab" id="t-family" aria-controls="p-matter" aria-selected="false" data-key="family"><span class="num" aria-hidden="true">III</span>Family</button>
+        <button role="tab" id="t-criminal" aria-controls="p-matter" aria-selected="false" data-key="criminal"><span class="num" aria-hidden="true">IV</span>Criminal defence</button>
+        <button role="tab" id="t-civil" aria-controls="p-matter" aria-selected="false" data-key="civil"><span class="num" aria-hidden="true">V</span>Civil litigation</button>
+        <button role="tab" id="t-advisory" aria-controls="p-matter" aria-selected="false" data-key="advisory"><span class="num" aria-hidden="true">VI</span>Compliance and advisory</button>
       </div>
       <div class="register-panel" id="p-matter" role="tabpanel" aria-labelledby="t-corporate" tabindex="0">
         <p class="panel-lead" id="m-lead">Setting a company up properly, and keeping its agreements sound.</p>
@@ -100,15 +108,15 @@
     <h2 id="approach-title">How we work</h2>
     <div class="principles">
       <div>
-        <h3>Strategy before paperwork</h3>
+        <span class="num" aria-hidden="true">I</span><h3>Strategy before paperwork</h3>
         <p>We start from what you need the outcome to be, then choose the route: negotiation, settlement or the courtroom.</p>
       </div>
       <div>
-        <h3>Discretion throughout</h3>
+        <span class="num" aria-hidden="true">II</span><h3>Discretion throughout</h3>
         <p>Your matter is handled in confidence from the first message, and only the counsel working on it see the file.</p>
       </div>
       <div>
-        <h3>Fees agreed up front</h3>
+        <span class="num" aria-hidden="true">III</span><h3>Fees agreed up front</h3>
         <p>After the first review we set out the next steps and what they cost, with fixed fees where the work allows it.</p>
       </div>
     </div>
@@ -169,6 +177,6 @@
   <p class="end-notice">Information on this site is general and is not legal advice. Contacting us does not create a lawyer and client relationship until we confirm an engagement in writing. © <span id="year">2026</span> LawGuild Legal Chambers.</p>
 </footer>
 
-<script src="app.js" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>
