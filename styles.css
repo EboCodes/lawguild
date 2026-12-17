@@ -180,3 +180,24 @@ h1, h2, h3 { font-weight: 400; }
   .bar-action { padding: 0 14px; font-size: 15px; }
   .mark { font-size: 22px; }
 }
+
+/* Header v2: symmetric, the mark centred like a letterhead */
+.bar-sym { display: grid; grid-template-columns: 1fr auto 1fr; }
+.bar-sym .mark { justify-self: center; display: inline-flex; align-items: baseline; gap: 10px; font-size: 30px; }
+.sect { color: var(--oxblood); font-size: 26px; }
+.nav-left { display: flex; gap: clamp(18px, 2.4vw, 32px); }
+.nav-left a { text-decoration: none; font-weight: 500; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center; }
+.nav-left a:hover { color: var(--oxblood); }
+.consult-link { justify-self: end; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 6px; text-decoration-thickness: 1px; text-decoration-color: var(--oxblood); }
+.consult-link:hover { color: var(--oxblood); }
+@media (max-width: 960px) {
+  .bar-sym { grid-template-columns: auto 1fr; }
+  .nav-left { display: none; }
+  .bar-sym .mark { justify-self: start; font-size: 26px; }
+}.sect { font-size: 36px; line-height: 0.8; }
+@media (max-width: 960px) {
+  .bar.bar-sym { display: flex; justify-content: space-between; }
+  .bar .nav-left { display: none; }
+  .consult-link { font-size: 15px; }
+}
+.mark .sect { display: inline !important; }
